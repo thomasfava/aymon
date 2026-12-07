@@ -96,8 +96,8 @@ a {
   }
 
   &:focus-visible {
-    outline: thin dotted color-complementary("primary");
-    outline-offset: 0.3rem;
+    outline: 2px solid color-complementary("primary");
+    outline-offset: 0.6rem;
   }
 
   img {

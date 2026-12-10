@@ -86,14 +86,18 @@ a {
   text-decoration-skip-ink: auto;
   text-underline-position: under;
   text-decoration-color: color("primary");
+  text-underline-offset: 0.04rem;
+  text-decoration-thickness: 1px;
 
-  &:hover {
+  &:hover,
+  &:focus {
     color: $color-base-link-hover;
-    cursor: pointer;
+    text-decoration-color: color("primary");
   }
 
-  &:focus {
-    outline: none;
+  &:focus-visible {
+    outline: 2px solid color-complementary("primary");
+    outline-offset: 0.6rem;
   }
 
   img {
